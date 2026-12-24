@@ -20,5 +20,6 @@ This helper bridges the gap by listening to signals from the **GoldRush+** Firef
 1. Download the latest release or clone this repository:
    ```bash
    git clone [https://github.com/](https://github.com/)<your-username>/<your-helper-repo>.git
-2. Run the exe file
-   
+1. Unzip the downloaded folder.
+2. Run `helper.exe`.
+   - **Windows SmartScreen / Defender Note:** Because this program moves and clicks your mouse automatically, Windows may flag it as unrecognized. If a warning pops up, click **More info** → **Run anyway**.
